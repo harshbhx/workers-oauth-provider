@@ -2,9 +2,9 @@ name: CI
 
 on:
   push:
-    branches: [main, "scratch/**"]
+    branches: [main, 'scratch/**']
   pull_request:
-    branches: [main, "scratch/**"]
+    branches: [main, 'scratch/**']
 
 jobs:
   # Main test job (named "test" to satisfy GitHub's expected status check)
